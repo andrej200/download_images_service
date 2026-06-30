@@ -1,0 +1,4 @@
+bind_addr = ":8080"
+log_level = "debug"
+database_url = "mongodb+srv://andrej2000:521940Ros@cluster0-wtqvy.azure.mongodb.net/app?retryWrites=true&w=majority"
+session_key = "cx88xc9xc8cc9cx898989898898zx99889898z9z898989ccccc88989998z88898989ccx9889989898xxxx4cxc6565xc5jh"
